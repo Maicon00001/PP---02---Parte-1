@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz de Direito Processual Penal (Questões 1-50)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .justificativa {
+            display: none;
+            background-color: #f0f9ff; /* sky-50 */
+            border-left: 4px solid #0ea5e9; /* sky-500 */
+            padding: 1rem;
+            margin-top: 1rem;
+            border-radius: 0.25rem;
+        }
+        .justificativa.visible {
+            display: block;
+        }
+        .alternativa-label {
+            display: flex;
+            align-items: center;
+            padding: 0.5rem;
+            border-radius: 0.375rem;
+            cursor: pointer;
+            transition: background-color 0.2s ease-in-out;
+        }
+        .alternativa-label:hover {
+            background-color: #f3f4f6; /* gray-100 */
+        }
+        .alternativa-input:checked + .alternativa-label {
+            background-color: #dbeafe; /* blue-100 */
+            border: 1px solid #60a5fa; /* blue-400 */
+        }
+         .alternativa-input {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <div class="container mx-auto p-4 sm:p-6 lg:p-8 max-w-4xl">
+        <header class="text-center mb-8">
+            <h1 class="text-3xl sm:text-4xl font-bold text-gray-900">Quiz de Direito Processual Penal</h1>
+            <p class="text-md text-gray-600 mt-2">Questões 1 a 50 baseadas no CPP (p. 1-50)</p>
+        </header>
+
+        <main id="quiz-container" class="space-y-8">
+            
+            <!-- Questão 1 -->
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <p class="font-semibold text-lg mb-4">1. Considere a seguinte situação hipotética: Dr. Matias, juiz de direito, percebe que seu sogro é parte em um processo cível que será julgado por Dr. Cléber, advogado do réu em um processo criminal que tramita na vara de Dr. Matias. De acordo com o Código de Processo Penal, Dr. Matias:</p>
+                <div class="space-y-2">
+                    <div><input type="radio" name="q1" id="q1a" class="alternativa-input"><label for="q1a" class="alternativa-label">A) Está impedido de julgar o processo criminal, pois seu parente por afinidade em primeiro grau responde a processo que será julgado por uma das partes.</label></div>
+                    <div><input type="radio" name="q1" id="q1b" class="alternativa-input"><label for="q1b" class="alternativa-label">B) Dar-se-á por suspeito, pois seu parente por afinidade em primeiro grau responde a processo que tenha de ser julgado por uma das partes.</label></div>
+                    <div><input type="radio" name="q1" id="q1c" class="alternativa-input"><label for="q1c" class="alternativa-label">C) Não está impedido nem suspeito, pois a demanda cível de seu sogro não tem relação com o processo criminal.</label></div>
+                    <div><input type="radio" name="q1" id="q1d" class="alternativa-input"><label for="q1d" class="alternativa-label">D) Dar-se-á por suspeito, pois seu sogro é considerado ascendente para fins de aplicação do Art. 254, II, do CPP.</label></div>
+                    <div><input type="radio" name="q1" id="q1e" class="alternativa-input"><label for="q1e" class="alternativa-label">E) Está impedido, pois o advogado Dr. Cléber é considerado parte no processo para fins de impedimento.</label></div>
+                    <div><input type="radio" name="q1" id="q1f" class="alternativa-input"><label for="q1f" class="alternativa-label">F) Poderá continuar no processo, pois a regra de suspeição do Art. 254, III, não se aplica a parentes por afinidade.</label></div>
+                </div>
+                <button class="toggle-justificativa mt-4 bg-sky-600 text-white py-2 px-4 rounded-md hover:bg-sky-700 transition">Ver Justificativa</button>
+                <div class="justificativa">
+                    <p class="font-bold">Alternativa Correta: B</p>
+                    <p class="mt-2"><strong>Justificativa:</strong> A situação descrita se enquadra perfeitamente na hipótese de suspeição do Art. 254, III, do CPP. O juiz (Dr. Matias) tem um parente (sogro, afim em linha reta) que responde a um processo que terá de ser julgado por uma das partes do processo criminal (o advogado Dr. Cléber). A alternativa B é a única que descreve corretamente a situação como suspeição e aponta o fundamento legal correto. A alternativa A erra ao classificar como impedimento.</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Página do Arquivo:</strong> 3</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Artigo:</strong> Art. 254, III, do CPP</p>
+                    <blockquote class="mt-2 p-2 bg-gray-100 border-l-4 border-gray-300 text-sm">"Art. 254. O juiz dar-se-á por SUSPEITO, e, se não o fizer, PODERÁ ser recusado por qualquer das partes: [...] III - Se ele, seu cônjuge, ou parente, consanguíneo, ou afim, ATÉ o 3∘ GRAU, inclusive, sustentar demanda ou responder a processo que tenha de ser julgado por qualquer das partes;"</blockquote>
+                </div>
+            </div>
+
+            <!-- Questão 2 -->
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <p class="font-semibold text-lg mb-4">2. Durante um processo criminal, o juiz verifica que seu próprio filho está respondendo a um processo por fato análogo, sobre cujo caráter criminoso há intensa controvérsia doutrinária e jurisprudencial. Nessa hipótese, o magistrado deverá:</p>
+                <div class="space-y-2">
+                    <div><input type="radio" name="q2" id="q2a" class="alternativa-input"><label for="q2a" class="alternativa-label">A) Declarar-se impedido, com base no Art. 252, IV, por interesse direto no feito.</label></div>
+                    <div><input type="radio" name="q2" id="q2b" class="alternativa-input"><label for="q2b" class="alternativa-label">B) Declarar-se suspeito, com base no Art. 254, II.</label></div>
+                    <div><input type="radio" name="q2" id="q2c" class="alternativa-input"><label for="q2c" class="alternativa-label">C) Continuar no processo, pois a suspeição só ocorreria se o próprio juiz estivesse respondendo ao processo análogo.</label></div>
+                    <div><input type="radio" name="q2" id="q2d" class="alternativa-input"><label for="q2d" class="alternativa-label">D) Consultar as partes sobre a manutenção de sua jurisdição no feito.</label></div>
+                    <div><input type="radio" name="q2" id="q2e" class="alternativa-input"><label for="q2e" class="alternativa-label">E) Declarar-se suspeito, com base no Art. 254, III, por sustentar demanda contra uma das partes.</label></div>
+                    <div><input type="radio" name="q2" id="q2f" class="alternativa-input"><label for="q2f" class="alternativa-label">F) Declarar-se impedido, pois a situação se equipara a ter aconselhado uma das partes.</label></div>
+                </div>
+                <button class="toggle-justificativa mt-4 bg-sky-600 text-white py-2 px-4 rounded-md hover:bg-sky-700 transition">Ver Justificativa</button>
+                <div class="justificativa">
+                    <p class="font-bold">Alternativa Correta: B</p>
+                    <p class="mt-2"><strong>Justificativa:</strong> O Art. 254, II, do CPP, prevê a suspeição do juiz se ele, seu cônjuge, ascendente ou descendente (no caso, o filho) estiver respondendo a processo por fato análogo, sobre cujo caráter criminoso haja controvérsia. A alternativa B descreve exatamente essa hipótese. Não se trata de impedimento (A), e a regra abrange expressamente o descendente (C).</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Página do Arquivo:</strong> 3</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Artigo:</strong> Art. 254, II, do CPP</p>
+                    <blockquote class="mt-2 p-2 bg-gray-100 border-l-4 border-gray-300 text-sm">"Art. 254. O juiz dar-se-á por SUSPEITO [...] II - Se ele, seu cônjuge, ascendente ou descendente, estiver respondendo a processo por fato análogo, sobre cujo caráter criminoso haja controvérsia;"</blockquote>
+                </div>
+            </div>
+
+            <!-- Questão 3 -->
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <p class="font-semibold text-lg mb-4">3. Após a dissolução de seu casamento, do qual não sobrevieram descendentes, o Juiz Fernando é designado para julgar um processo em que seu ex-cunhado é o réu. Conforme o Art. 255 do Código de Processo Penal, o Juiz Fernando:</p>
+                <div class="space-y-2">
+                    <div><input type="radio" name="q3" id="q3a" class="alternativa-input"><label for="q3a" class="alternativa-label">A) Poderá julgar o processo, pois o vínculo de afinidade cessou com a dissolução do casamento sem descendentes.</label></div>
+                    <div><input type="radio" name="q3" id="q3b" class="alternativa-input"><label for="q3b" class="alternativa-label">B) Não poderá julgar o processo, pois o cunhado está na lista de exceções que mantêm o impedimento mesmo após a dissolução do casamento sem descendentes.</label></div>
+                    <div><input type="radio" name="q3" id="q3c" class="alternativa-input"><label for="q3c" class="alternativa-label">C) Deverá se declarar suspeito por amizade íntima, que é presumida da relação de parentesco anterior.</label></div>
+                    <div><input type="radio" name="q3" id="q3d" class="alternativa-input"><label for="q3d" class="alternativa-label">D) Não poderá julgar o processo, pois o vínculo de afinidade em linha colateral só se extingue após dois anos da dissolução do casamento.</label></div>
+                    <div><input type="radio" name="q3" id="q3e" class="alternativa-input"><label for="q3e" class="alternativa-label">E) Poderá julgar o processo, desde que o ex-cunhado não se oponha formalmente.</label></div>
+                    <div><input type="radio" name="q3" id="q3f" class="alternativa-input"><label for="q3f" class="alternativa-label">F) Está impedido de julgar, pois o vínculo de afinidade, uma vez estabelecido, é perpétuo para fins processuais penais.</label></div>
+                </div>
+                <button class="toggle-justificativa mt-4 bg-sky-600 text-white py-2 px-4 rounded-md hover:bg-sky-700 transition">Ver Justificativa</button>
+                <div class="justificativa">
+                    <p class="font-bold">Alternativa Correta: B</p>
+                    <p class="mt-2"><strong>Justificativa:</strong> O Art. 255 do CPP estabelece que, dissolvido o casamento sem descendentes, o impedimento/suspeição por afinidade cessa, salvo para uma lista específica de parentes: sogro, padrasto, cunhado, genro ou enteado. Como o réu é ex-cunhado do juiz, ele se enquadra na exceção, e o juiz Fernando não poderá julgar o processo.</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Página do Arquivo:</strong> 5</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Artigo:</strong> Art. 255 do CPP</p>
+                    <blockquote class="mt-2 p-2 bg-gray-100 border-l-4 border-gray-300 text-sm">"mas, AINDA QUE dissolvido o casamento sem descendentes, não funcionará como juiz o sogro, o padrasto, o cunhado, o genro ou enteado de quem for parte no processo."</blockquote>
+                </div>
+            </div>
+
+            <!-- Questão 4 -->
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <p class="font-semibold text-lg mb-4">4. Um advogado, nomeado pelo juiz como defensor dativo para um réu que não é pobre, atua diligentemente no processo. Ao final, o juiz arbitra os honorários a serem pagos. De acordo com o parágrafo único do Art. 263 do CPP:</p>
+                <div class="space-y-2">
+                    <div><input type="radio" name="q4" id="q4a" class="alternativa-input"><label for="q4a" class="alternativa-label">A) O Estado arcará com os honorários, pois a nomeação foi feita pelo juiz.</label></div>
+                    <div><input type="radio" name="q4" id="q4b" class="alternativa-input"><label for="q4b" class="alternativa-label">B) O acusado, que não for pobre, será obrigado a pagar os honorários do defensor dativo.</label></div>
+                    <div><input type="radio" name="q4" id="q4c" class="alternativa-input"><label for="q4c" class="alternativa-label">C) Os honorários serão dispensados, pois a defesa dativa é um múnus público.</label></div>
+                    <div><input type="radio" name="q4" id="q4d" class="alternativa-input"><label for="q4d" class="alternativa-label">D) O acusado pagará apenas metade dos honorários, sendo o restante custeado pelo fundo de assistência judiciária.</label></div>
+                    <div><input type="radio" name="q4" id="q4e" class="alternativa-input"><label for="q4e" class="alternativa-label">E) O pagamento dos honorários é facultativo para o acusado, dependendo de sua concordância.</label></div>
+                    <div><input type="radio" name="q4" id="q4f" class="alternativa-input"><label for="q4f" class="alternativa-label">F) O juiz não pode arbitrar honorários, devendo a questão ser resolvida entre o advogado e o réu em ação própria.</label></div>
+                </div>
+                <button class="toggle-justificativa mt-4 bg-sky-600 text-white py-2 px-4 rounded-md hover:bg-sky-700 transition">Ver Justificativa</button>
+                <div class="justificativa">
+                    <p class="font-bold">Alternativa Correta: B</p>
+                    <p class="mt-2"><strong>Justificativa:</strong> A lei prevê que, caso o juiz nomeie um defensor dativo para o acusado que não seja pobre, este último terá a obrigação de arcar com os honorários arbitrados pelo juiz. A defesa dativa, nesse caso, não é gratuita.</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Página do Arquivo:</strong> 7</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Artigo:</strong> Art. 263, Parágrafo único, do CPP</p>
+                    <blockquote class="mt-2 p-2 bg-gray-100 border-l-4 border-gray-300 text-sm">"Parágrafo único. O acusado, que NÃO FOR POBRE, será obrigado a pagar os honorários do defensor dativo, arbitrados pelo juiz."</blockquote>
+                </div>
+            </div>
+
+            <!-- Questão 5 -->
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <p class="font-semibold text-lg mb-4">5. O defensor constituído do réu, por motivo de doença súbita de um familiar, não pode comparecer à audiência de instrução. Ele comunica o fato ao juízo por petição eletrônica trinta minutos antes do início do ato, mas não anexa nenhum comprovante. De acordo com o Art. 265 do CPP, o juiz:</p>
+                <div class="space-y-2">
+                    <div><input type="radio" name="q5" id="q5a" class="alternativa-input"><label for="q5a" class="alternativa-label">A) Deverá adiar a audiência, pois a justificativa, ainda que não provada de imediato, foi apresentada.</label></div>
+                    <div><input type="radio" name="q5" id="q5b" class="alternativa-input"><label for="q5b" class="alternativa-label">B) Não determinará o adiamento, pois incumbe ao defensor provar o impedimento até a abertura da audiência, e nomeará um defensor substituto para o ato.</label></div>
+                    <div><input type="radio" name="q5" id="q5c" class="alternativa-input"><label for="q5c" class="alternativa-label">C) Suspenderá o processo até que o defensor apresente o atestado médico do familiar.</label></div>
+                    <div><input type="radio" name="q5" id="q5d" class="alternativa-input"><label for="q5d" class="alternativa-label">D) Deverá adiar a audiência, pois a ausência de prova imediata configura mera irregularidade.</label></div>
+                    <div><input type="radio" name="q5" id="q5e" class="alternativa-input"><label for="q5e" class="alternativa-label">E) Considerará o ato como abandono de processo e comunicará a OAB.</label></div>
+                    <div><input type="radio" name="q5" id="q5f" class="alternativa-input"><label for="q5f" class="alternativa-label">F) Realizará o ato sem a presença da defesa, pois a ausência não foi devidamente comprovada no prazo legal.</label></div>
+                </div>
+                <button class="toggle-justificativa mt-4 bg-sky-600 text-white py-2 px-4 rounded-md hover:bg-sky-700 transition">Ver Justificativa</button>
+                <div class="justificativa">
+                    <p class="font-bold">Alternativa Correta: B</p>
+                    <p class="mt-2"><strong>Justificativa:</strong> O Art. 265, § 2º, do CPP, é claro ao estabelecer que incumbe ao defensor provar o impedimento até a abertura da audiência. Se não o fizer, o juiz não adiará o ato e nomeará um substituto, ainda que provisoriamente, para garantir o direito de defesa e a continuidade do processo. A mera comunicação sem prova não é suficiente para o adiamento.</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Página do Arquivo:</strong> 8</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Artigo:</strong> Art. 265, § 2º, do CPP</p>
+                    <blockquote class="mt-2 p-2 bg-gray-100 border-l-4 border-gray-300 text-sm">"§ 2º Incumbe ao defensor provar o impedimento ATÉ A ABERTURA DA AUDIÊNCIA. Não o fazendo, o juiz não determinará o adiamento de ato algum do processo, devendo nomear defensor substituto, AINDA QUE provisoriamente ou só para o efeito do ato."</blockquote>
+                </div>
+            </div>
+
+            <!-- Questão 6 -->
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <p class="font-semibold text-lg mb-4">6. As causas de suspeição previstas no Art. 254 do CPP, por seu caráter subjetivo, estendem-se, no que for aplicável, a diversos sujeitos processuais. Assinale a alternativa que indica corretamente a quem se aplicam tais prescrições, conforme o material de estudo.</p>
+                <div class="space-y-2">
+                    <div><input type="radio" name="q6" id="q6a" class="alternativa-input"><label for="q6a" class="alternativa-label">A) Apenas aos jurados e aos membros do Ministério Público.</label></div>
+                    <div><input type="radio" name="q6" id="q6b" class="alternativa-input"><label for="q6b" class="alternativa-label">B) Apenas aos peritos e aos intérpretes, por serem auxiliares diretos do juízo.</label></div>
+                    <div><input type="radio" name="q6" id="q6c" class="alternativa-input"><label for="q6c" class="alternativa-label">C) Aos serventuários, funcionários da justiça, jurados e órgãos do Ministério Público.</label></div>
+                    <div><input type="radio" name="q6" id="q6d" class="alternativa-input"><label for="q6d" class="alternativa-label">D) Apenas às autoridades policiais que presidiram o inquérito.</label></div>
+                    <div><input type="radio" name="q6" id="q6e" class="alternativa-input"><label for="q6e" class="alternativa-label">E) Aos advogados de defesa e assistentes de acusação, para garantir a paridade de armas.</label></div>
+                    <div><input type="radio" name="q6" id="q6f" class="alternativa-input"><label for="q6f" class="alternativa-label">F) Apenas aos juízes, não se estendendo a nenhum outro funcionário ou parte.</label></div>
+                </div>
+                <button class="toggle-justificativa mt-4 bg-sky-600 text-white py-2 px-4 rounded-md hover:bg-sky-700 transition">Ver Justificativa</button>
+                <div class="justificativa">
+                    <p class="font-bold">Alternativa Correta: C</p>
+                    <p class="mt-2"><strong>Justificativa:</strong> O material de estudo, ao sistematizar o tema, indica expressamente a quem as regras de suspeição se estendem. O Art. 274 menciona os serventuários e funcionários da justiça, o Art. 258 menciona os órgãos do MP, e o Art. 448, § 2º, menciona os jurados. A alternativa C é a única que compila todos esses sujeitos.</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Página do Arquivo:</strong> 3</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Artigo:</strong> Arts. 274, 258, e 448, § 2º, do CPP</p>
+                    <blockquote class="mt-2 p-2 bg-gray-100 border-l-4 border-gray-300 text-sm">"Art. 274. As prescrições sobre suspeição dos juízes estendem-se aos serventuários e funcionários da justiça, no que lhes for aplicável. [...] Art. 258. [...] e a eles se estendem, no que lhes for aplicável, as prescrições relativas à suspeição e aos impedimentos dos juízes. [...] Art. 448, § 2º Aplicar-se-á aos jurados o disposto sobre os impedimentos, a suspeição e as incompatibilidades dos juízes togados."</blockquote>
+                </div>
+            </div>
+
+            <!-- Questão 7 -->
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <p class="font-semibold text-lg mb-4">7. Durante o cumprimento de uma carta precatória para citação, o juiz deprecado verifica que o réu se encontra em território sujeito à jurisdição de um terceiro juiz. Havendo tempo hábil, o procedimento correto a ser adotado pelo juiz deprecado, conforme o Art. 355, § 1º, do CPP, é:</p>
+                <div class="space-y-2">
+                    <div><input type="radio" name="q7" id="q7a" class="alternativa-input"><label for="q7a" class="alternativa-label">A) Devolver imediatamente a precatória ao juiz deprecante, informando a nova localidade do réu.</label></div>
+                    <div><input type="radio" name="q7" id="q7b" class="alternativa-input"><label for="q7b" class="alternativa-label">B) Expedir uma nova carta precatória, de ofício, para o terceiro juiz.</label></div>
+                    <div><input type="radio" name="q7" id="q7c" class="alternativa-input"><label for="q7c" class="alternativa-label">C) Remeter os autos da diligência diretamente ao terceiro juiz para a efetivação da citação, caracterizando a precatória itinerante.</label></div>
+                    <div><input type="radio" name="q7" id="q7d" class="alternativa-input"><label for="q7d" class="alternativa-label">D) Determinar a citação por edital, uma vez que o réu não foi encontrado em sua jurisdição.</label></div>
+                    <div><input type="radio" name="q7" id="q7e" class="alternativa-input"><label for="q7e" class="alternativa-label">E) Comunicar o juiz deprecante e aguardar novas instruções sobre como proceder.</label></div>
+                    <div><input type="radio" name="q7" id="q7f" class="alternativa-input"><label for="q7f" class="alternativa-label">F) Cumprir a citação na nova localidade, ainda que fora de sua jurisdição, em nome da celeridade processual.</label></div>
+                </div>
+                <button class="toggle-justificativa mt-4 bg-sky-600 text-white py-2 px-4 rounded-md hover:bg-sky-700 transition">Ver Justificativa</button>
+                <div class="justificativa">
+                    <p class="font-bold">Alternativa Correta: C</p>
+                    <p class="mt-2"><strong>Justificativa:</strong> Esta é a hipótese da chamada "carta precatória itinerante". Se o juiz deprecado constata que o réu está na jurisdição de outro juiz e há tempo suficiente para a citação, ele não devolve a carta, mas a remete diretamente ao juízo competente para a diligência.</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Página do Arquivo:</strong> 12</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Artigo:</strong> Art. 355, § 1º, do CPP</p>
+                    <blockquote class="mt-2 p-2 bg-gray-100 border-l-4 border-gray-300 text-sm">"§ 1º Verificado que o réu se encontra em território sujeito à jurisdição de outro juiz, a este remeterá o juiz deprecado os autos para efetivação da diligência, DESDE QUE HAJA TEMPO para fazer-se a citação."</blockquote>
+                </div>
+            </div>
+
+            <!-- Questão 8 -->
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <p class="font-semibold text-lg mb-4">8. Em uma situação de extrema urgência que demanda a citação imediata de um réu em outra comarca, o juiz deprecante decide expedir uma carta precatória por via telegráfica. Para a validade deste ato, o Art. 356 do CPP exige que:</p>
+                <div class="space-y-2">
+                    <div><input type="radio" name="q8" id="q8a" class="alternativa-input"><label for="q8a" class="alternativa-label">A) A precatória contenha a transcrição integral da denúncia.</label></div>
+                    <div><input type="radio" name="q8" id="q8b" class="alternativa-input"><label for="q8b" class="alternativa-label">B) O juiz deprecado confirme o recebimento por igual via em até 24 horas.</label></div>
+                    <div><input type="radio" name="q8" id="q8c" class="alternativa-input"><label for="q8c" class="alternativa-label">C) A firma do juiz seja reconhecida, e que a estação expedidora mencione tal fato.</label></div>
+                    <div><input type="radio" name="q8" id="q8d" class="alternativa-input"><label for="q8d" class="alternativa-label">D) As partes sejam previamente intimadas sobre a expedição por via telegráfica.</label></div>
+                    <div><input type="radio" name="q8" id="q8e" class="alternativa-input"><label for="q8e" class="alternativa-label">E) A precatória seja confirmada por via postal no prazo de 5 dias.</label></div>
+                    <div><input type="radio" name="q8" id="q8f" class="alternativa-input"><label for="q8f" class="alternativa-label">F) O telegrama seja assinado digitalmente pelo escrivão e pelo juiz.</label></div>
+                </div>
+                <button class="toggle-justificativa mt-4 bg-sky-600 text-white py-2 px-4 rounded-md hover:bg-sky-700 transition">Ver Justificativa</button>
+                <div class="justificativa">
+                    <p class="font-bold">Alternativa Correta: C</p>
+                    <p class="mt-2"><strong>Justificativa:</strong> A expedição de precatória por via telegráfica é uma medida excepcional para casos de urgência e, para garantir sua autenticidade, a lei exige o reconhecimento da firma do juiz, devendo a estação expedidora mencionar essa formalidade.</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Página do Arquivo:</strong> 13</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Artigo:</strong> Art. 356 do CPP</p>
+                    <blockquote class="mt-2 p-2 bg-gray-100 border-l-4 border-gray-300 text-sm">"Art. 356. Se houver URGÊNCIA, a PRECATÓRIA [...] PODERÁ ser expedida por VIA TELEGRÁFICA, depois de reconhecida a firma do juiz, o que a estação expedidora mencionará."</blockquote>
+                </div>
+            </div>
+
+            <!-- Questão 9 -->
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <p class="font-semibold text-lg mb-4">9. O material de estudo compara a citação do militar no Código de Processo Penal (CPP) e no Código de Processo Civil (CPC). De acordo com o parágrafo único do Art. 243 do CPC, o militar em serviço ativo será citado na unidade em que estiver servindo, como exceção, quando:</p>
+                <div class="space-y-2">
+                    <div><input type="radio" name="q9" id="q9a" class="alternativa-input"><label for="q9a" class="alternativa-label">A) O crime for de natureza militar.</label></div>
+                    <div><input type="radio" name="q9" id="q9b" class="alternativa-input"><label for="q9b" class="alternativa-label">B) A citação for requerida pelo Ministério Público Militar.</label></div>
+                    <div><input type="radio" name="q9" id="q9c" class="alternativa-input"><label for="q9c" class="alternativa-label">C) Sua residência for desconhecida ou, se conhecida, ele não for encontrado nela.</label></div>
+                    <div><input type="radio" name="q9" id="q9d" class="alternativa-input"><label for="q9d" class="alternativa-label">D) O chefe do respectivo serviço autorizar expressamente a citação na unidade.</label></div>
+                    <div><input type="radio" name="q9" id="q9e" class="alternativa-input"><label for="q9e" class="alternativa-label">E) A citação por mandado em sua residência for frustrada por três vezes.</label></div>
+                    <div><input type="radio" name="q9" id="q9f" class="alternativa-input"><label for="q9f" class="alternativa-label">F) O militar estiver em missão oficial fora da comarca de sua residência.</label></div>
+                </div>
+                <button class="toggle-justificativa mt-4 bg-sky-600 text-white py-2 px-4 rounded-md hover:bg-sky-700 transition">Ver Justificativa</button>
+                <div class="justificativa">
+                    <p class="font-bold">Alternativa Correta: C</p>
+                    <p class="mt-2"><strong>Justificativa:</strong> A tabela comparativa na página 15 do material de estudo esclarece a diferença. Enquanto o CPP prevê a citação por intermédio do chefe, o CPC estabelece que a regra é a citação na residência. A citação na unidade militar é uma exceção que ocorre apenas se a residência for desconhecida ou se o militar não for encontrado nela.</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Página do Arquivo:</strong> 15</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Artigo:</strong> Art. 243, Parágrafo único, do CPC (conforme material)</p>
+                    <blockquote class="mt-2 p-2 bg-gray-100 border-l-4 border-gray-300 text-sm">"O militar EM SERVIÇO ATIVO será citado: REGRA EM SUA RESIDÊNCIA. EXCEÇÃO NA UNIDADE, SE: ✔ Residência desconhecida; ou ✔ Não encontrado nela."</blockquote>
+                </div>
+            </div>
+
+            <!-- Questão 10 -->
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <p class="font-semibold text-lg mb-4">10. Um réu, citado por edital, comparece em juízo após o término do prazo do edital, mas antes de qualquer outra deliberação judicial. De acordo com o Art. 363, § 4º, do CPP, o processo:</p>
+                <div class="space-y-2">
+                    <div><input type="radio" name="q10" id="q10a" class="alternativa-input"><label for="q10a" class="alternativa-label">A) Será anulado desde a citação, que se tornou sem efeito.</label></div>
+                    <div><input type="radio" name="q10" id="q10b" class="alternativa-input"><label for="q10b" class="alternativa-label">B) Continuará suspenso, aguardando a constituição de advogado.</label></div>
+                    <div><input type="radio" name="q10" id="q10c" class="alternativa-input"><label for="q10c" class="alternativa-label">C) Observará o disposto nos arts. 394 e seguintes, retomando seu curso normal.</label></div>
+                    <div><input type="radio" name="q10" id="q10d" class="alternativa-input"><label for="q10d" class="alternativa-label">D) Será extinto, pois o comparecimento sana a ausência anterior.</label></div>
+                    <div><input type="radio" name="q10" id="q10e" class="alternativa-input"><label for="q10e" class="alternativa-label">E) Terá o prazo prescricional contado em dobro a partir do comparecimento.</label></div>
+                    <div><input type="radio" name="q10" id="q10f" class="alternativa-input"><label for="q10f" class="alternativa-label">F) Será remetido à Defensoria Pública para a apresentação de resposta à acusação.</label></div>
+                </div>
+                <button class="toggle-justificativa mt-4 bg-sky-600 text-white py-2 px-4 rounded-md hover:bg-sky-700 transition">Ver Justificativa</button>
+                <div class="justificativa">
+                    <p class="font-bold">Alternativa Correta: C</p>
+                    <p class="mt-2"><strong>Justificativa:</strong> O comparecimento do réu citado por edital faz cessar a suspensão do processo. A partir desse momento, o feito retoma seu curso normal, observando o procedimento comum previsto nos artigos 394 e seguintes (oferecimento de resposta à acusação, etc.).</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Página do Arquivo:</strong> 16</p>
+                    <p class="mt-2 text-sm text-gray-600"><strong>Artigo:</strong> Art. 363, § 4º, do CPP</p>
+                    <blockquote class="mt-2 p-2 bg-gray-100 border-l-4 border-gray-300 text-sm">"§ 4º Comparecendo o acusado citado por edital, em QUALQUER TEMPO, o processo observará o disposto nos arts. 394 e seguintes deste Código."</blockquote>
+                </div>
+            </div>
+
+            <!-- As próximas questões (11-50) seguirão a mesma estrutura -->
+            <div id="remaining-questions"></div>
+
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const questions = [
+                // Q11
+                {
+                    question: "11. Estando o acusado em país estrangeiro, em lugar sabido, a citação por carta rogatória acarreta uma consequência específica para a prescrição, conforme o Art. 368 do CPP. Assinale a alternativa que descreve corretamente o efeito.",
+                    options: [
+                        "A) A suspensão do processo e do curso do prazo de prescrição até o cumprimento da carta.",
+                        "B) A suspensão do curso do prazo de prescrição até o seu cumprimento, sem que haja suspensão do processo.",
+                        "C) A interrupção do prazo de prescrição, que voltará a correr por inteiro após o cumprimento da carta.",
+                        "D) A redução do prazo de prescrição pela metade, devido à dificuldade de citação.",
+                        "E) A suspensão do processo, mas o prazo de prescrição continua a correr normally.",
+                        "F) A suspensão do prazo de prescrição apenas se o país estrangeiro não tiver acordo de cooperação com o Brasil."
+                    ],
+                    answer: "B",
+                    justification: "O Art. 368 do CPP é específico ao prever a suspensão apenas do prazo prescricional, e não do processo em si. A nota de 'ATENÇÃO!' na página 18 reforça essa distinção crucial.",
+                    page: 18,
+                    article: "Art. 368 do CPP",
+                    quote: "Estando o acusado no ESTRANGEIRO, em LUGAR SABIDO, será citado mediante CARTA ROGATÓRIA, SUSPENDENDO-SE o curso do prazo de prescrição até o seu cumprimento. [...] nada fala sobre suspensão do 'processo', ok?"
+                },
+                // Q12
+                {
+                    question: "12. As citações que houverem de ser feitas em legações estrangeiras, como consulados e embaixadas situadas no Brasil, serão efetuadas mediante:",
+                    options: [
+                        "A) Mandado judicial cumprido por oficial de justiça com autorização especial.",
+                        "B) Carta rogatória.",
+                        "C) Ofício diplomático encaminhado pelo Ministério da Justiça.",
+                        "D) Carta precatória dirigida ao chefe da legação.",
+                        "E) Edital publicado no Diário Oficial da União.",
+                        "F) Comunicação direta do juiz da causa ao embaixador ou cônsul."
+                    ],
+                    answer: "B",
+                    justification: "Legações estrangeiras, como embaixadas, são consideradas território estrangeiro para fins de jurisdição. Portanto, a comunicação judicial para atos como a citação deve ser feita por meio de carta rogatória, o instrumento de cooperação jurídica internacional.",
+                    page: 19,
+                    article: "Art. 369 do CPP",
+                    quote: "Art. 369. As citações que houverem de ser feitas em legações ESTRANGEIRAS serão efetuadas mediante CARTA ROGATÓRIA."
+                },
+                // Q13
+                {
+                    question: "13. Em uma comarca onde não há órgão de publicação dos atos judiciais, o juiz precisa intimar o advogado constituído pelo réu. Assinale a alternativa que apresenta uma forma de intimação NÃO prevista no Art. 370, § 2º, do CPP para essa situação.",
+                    options: [
+                        "A) Diretamente pelo escrivão.",
+                        "B) Por mandado.",
+                        "C) Por via postal com comprovante de recebimento.",
+                        "D) Por edital afixado na porta do fórum.",
+                        "E) Por qualquer outro meio idôneo.",
+                        "F) Todas as alternativas anteriores, exceto uma, estão previstas em lei."
+                    ],
+                    answer: "D",
+                    justification: "O Art. 370, § 2º, lista os meios alternativos de intimação na ausência de órgão de publicação: diretamente pelo escrivão, por mandado, por via postal com AR, ou por outro meio idôneo. A citação por edital não está prevista como meio de intimação para o advogado nessas circunstâncias.",
+                    page: 20,
+                    article: "Art. 370, § 2º, do CPP",
+                    quote: "§ 2º Caso NÃO HAJA órgão de publicação dos atos judiciais na comarca, a INTIMAÇÃO far-se-á: Diretamente pelo ESCRIVÃO; Por mandado; Por VIA POSTAL com comprovante de recebimento; ou Por qualquer outro meio idôneo."
+                },
+                // Q14
+                {
+                    question: "14. A intimação pode ser realizada por despacho na própria petição em que for requerida. Nesse caso, o Art. 371 do CPP determina que deverá ser observado o disposto no Art. 357. Isso significa que:",
+                    options: [
+                        "A) A petição deverá ser assinada pelo juiz e pelo escrivão.",
+                        "B) O despacho deverá indicar o nome do réu e o fim do ato.",
+                        "C) A parte deverá receber uma contrafé da petição com o despacho.",
+                        "D) O ato se assemelha aos requisitos extrínsecos da citação por mandado, como a menção de dia e hora.",
+                        "E) A intimação só será válida se a parte rubricar o despacho na petição.",
+                        "F) O despacho deverá ser publicado em órgão oficial para ter validade."
+                    ],
+                    answer: "D",
+                    justification: "O Art. 371 remete ao Art. 357, que trata dos requisitos extrínsecos da citação por mandado. Esses requisitos são os atos praticados pelo oficial de justiça, como a leitura, a entrega da contrafé e a menção do dia e da hora do ato. Portanto, a intimação por despacho na petição deve observar formalidades análogas para garantir a ciência inequívoca da parte.",
+                    page: 21,
+                    article: "Art. 371 do CPP",
+                    quote: "SERÁ ADMISSÍVEL a intimação por DESPACHO na petição em que for requerida, observado o disposto no art. 357."
+                },
+                // Q15
+                {
+                    question: "15. Conforme o Art. 394-A do CPP, os processos que apurem violência contra a mulher terão prioridade de tramitação. Além disso, o § 1º do mesmo artigo estabelece uma regra específica sobre custas processuais. Assinale a alternativa correta sobre essa regra.",
+                    options: [
+                        "A) Tais processos são sempre isentos de custas, taxas ou despesas, sem exceção.",
+                        "B) A isenção de custas, taxas ou despesas processuais se aplica, salvo em caso de má-fé.",
+                        "C) A vítima terá direito à isenção de custas apenas se comprovar hipossuficiência econômica.",
+                        "D) A isenção de custas se aplica apenas à fase de inquérito, não abrangendo o processo judicial.",
+                        "E) O agressor, se condenado, deverá ressarcir as custas adiantadas pela vítima.",
+                        "F) A isenção de custas só se aplica se a vítima for representada pela Defensoria Pública."
+                    ],
+                    answer: "B",
+                    justification: "A Lei nº 14.994/24, incluída no material de estudo, alterou o Art. 394-A do CPP, estabelecendo a isenção de custas, taxas ou despesas processuais, mas com uma ressalva importante: a isenção não se aplica em caso de má-fé da parte beneficiada.",
+                    page: 25,
+                    article: "Art. 394-A, § 1º, do CPP",
+                    quote: "§ 1º Os processos que apurem violência contra a mulher INDEPENDERÃO do pagamento de custas, taxas ou despesas processuais, SALVO em caso de MÁ-FÉ."
+                },
+                // Q16
+                {
+                    question: "16. A isenção de custas nos processos de violência contra a mulher, em caso de morte da vítima, aplica-se a seus sucessores. De acordo com o Art. 394-A, § 2º, do CPP, a quem se estende esse benefício?",
+                    options: [
+                        "A) A qualquer parente da vítima até o quarto grau.",
+                        "B) Apenas ao cônjuge ou companheiro sobrevivente.",
+                        "C) Ao cônjuge, ascendente, descendente ou irmão, quando a estes couber o direito de representação ou de oferecer queixa ou prosseguir com a ação.",
+                        "D) Apenas aos herdeiros necessários, conforme definido no Código Civil.",
+                        "E) Ao espólio da vítima, representado pelo inventariante.",
+                        "F) A qualquer pessoa que dependesse economicamente da vítima."
+                    ],
+                    answer: "C",
+                    justification: "O § 2º do Art. 394-A delimita expressamente o rol de sucessores que podem se beneficiar da isenção de custas em caso de morte da vítima. O benefício não é amplo, restringindo-se ao cônjuge, ascendente, descendente ou irmão, e condicionado ao fato de que a eles caiba o direito de prosseguir com a ação.",
+                    page: 25,
+                    article: "Art. 394-A, § 2º, do CPP",
+                    quote: "§ 2º As isenções de que trata o § 1º deste artigo APLICAM-SE APENAS à vítima e, em caso de morte, ao cônjuge, ascendente, descendente ou irmão, QUANDO a estes couber o direito de representação ou de oferecer queixa ou prosseguir com a ação."
+                },
+                 // Q17
+                {
+                    question: "17. Na resposta à acusação, o réu pode arguir uma exceção (de suspeição, impedimento, etc.). Conforme o Art. 396-A, § 1º, do CPP, a exceção:",
+                    options: [
+                        "A) Será processada nos mesmos autos, suspendendo o processo principal.",
+                        "B) Será processada em apartado, sem suspender o andamento do processo principal.",
+                        "C) Será julgada imediatamente pelo juiz na audiência de instrução.",
+                        "D) Suspenderá o prazo para a apresentação das demais teses de defesa.",
+                        "E) Será processada em apartado, e o processo principal ficará suspenso até seu julgamento.",
+                        "F) Deverá ser arguida em petição autônoma antes da resposta à acusação."
+                    ],
+                    answer: "E",
+                    justification: "O Art. 396-A, § 1º, determina que a exceção será processada em apartado. Embora o dispositivo não mencione a suspensão, a regra geral para as exceções (exceto a de suspeição) é que elas suspendem o curso do processo principal até que sejam julgadas, conforme o Art. 111 do CPP. A alternativa E combina a informação do artigo com a regra geral do processamento de exceções.",
+                    page: 25,
+                    article: "Art. 396-A, § 1º, do CPP",
+                    quote: "§ 1º A EXCEÇÃO será processada em APARTADO, nos termos dos arts. 95 a 112 deste Código."
+                },
+                // Q18
+                {
+                    question: "18. O Art. 399, § 2º, do CPP estabelece que 'O juiz que presidiu a instrução deverá proferir a sentença'. Este dispositivo consagra o princípio:",
+                    options: [
+                        "A) Do juiz natural.",
+                        "B) Da inércia da jurisdição.",
+                        "C) Da identidade física do juiz.",
+                        "D) Do duplo grau de jurisdição.",
+                        "E) Da improrrogabilidade da competência.",
+                        "F) Da publicidade dos atos processuais."
+                    ],
+                    answer: "C",
+                    justification: "Este princípio determina que o juiz que colheu a prova, que teve contato direto com as partes e testemunhas durante a instrução, é quem possui as melhores condições para julgar a causa.",
+                    page: 28,
+                    article: "Art. 399, § 2º, do CPP",
+                    quote: "§ 2º O juiz que presidiu a instrução deverá proferir a sentença."
+                },
+                // Q19
+                {
+                    question: "19. Durante a audiência de instrução no rito ordinário, os esclarecimentos dos peritos, conforme o Art. 400, § 2º, do CPP:",
+                    options: [
+                        "A) São obrigatórios em todos os processos que envolvem prova pericial.",
+                        "B) Dependerão de prévio requerimento das partes.",
+                        "C) Podem ser determinados de ofício pelo juiz a qualquer momento.",
+                        "D) Ocorrem no início da audiência, antes da oitiva do ofendido.",
+                        "E) Só podem ser requeridos pelo Ministério Público.",
+                        "F) São realizados por escrito, através da juntada de laudo complementar."
+                    ],
+                    answer: "B",
+                    justification: "Diferentemente da oitiva de testemunhas, a manifestação dos peritos em audiência não é um ato obrigatório. A lei condiciona sua ocorrência a um prévio requerimento das partes, que será analisado pelo juiz.",
+                    page: 29,
+                    article: "Art. 400, § 2º, do CPP",
+                    quote: "§ 2º Os esclarecimentos dos peritos DEPENDERÃO de prévio requerimento das PARTES."
+                },
+                // Q20
+                {
+                    question: "20. A parte poderá desistir da inquirição de qualquer das testemunhas arroladas. Contudo, o Art. 401, § 2º, do CPP, estabelece uma ressalva a essa regra, que é o disposto no Art. 209. Isso significa que:",
+                    options: [
+                        "A) A desistência só é válida se a parte contrária concordar.",
+                        "B) A desistência não impede que o juiz, se julgar necessário, ouça a testemunha como testemunha do juízo.",
+                        "C) A desistência de testemunha de acusação só pode ocorrer com a anuência do assistente.",
+                        "D) Uma vez arrolada, a testemunha não pode mais ser dispensada.",
+                        "E) A desistência só pode ser homologada se a testemunha ainda não tiver sido intimada.",
+                        "F) A parte que desiste de uma testemunha perde o direito de arrolar outra em seu lugar."
+                    ],
+                    answer: "B",
+                    justification: "A ressalva ao Art. 209 do CPP significa que, mesmo que a parte desista da testemunha, o juiz, no exercício de seu poder instrutório e na busca da verdade, pode decidir ouvi-la se entender que seu depoimento é necessário para o esclarecimento dos fatos.",
+                    page: 29,
+                    article: "Art. 401, § 2º, do CPP",
+                    quote: "§ 2º A parte PODERÁ DESISTIR da inquirição de qualquer das testemunhas ARROLADAS, RESSALVADO o disposto no art. 209 deste Código."
+                },
+                // Q21
+                {
+                    question: "21. Ao final da audiência de instrução, as partes podem requerer diligências. De acordo com o Art. 402 do CPP, a necessidade de tais diligências deve:",
+                    options: [
+                        "A) Ter sido apontada na resposta à acusação.",
+                        "B) Ser reconhecida de ofício pelo juiz.",
+                        "C) Originar-se de circunstâncias ou fatos apurados na instrução.",
+                        "D) Ser consensual entre acusação e defesa.",
+                        "E) Referir-se exclusivamente a provas documentais novas.",
+                        "F) Ser imprescindível para a comprovação da materialidade do delito."
+                    ],
+                    answer: "C",
+                    justification: "O Art. 402 é claro ao limitar o requerimento de diligências ao final da audiência àquelas cuja necessidade tenha surgido de fatos ou circunstâncias apurados durante a própria instrução. Não se trata de uma nova oportunidade para requerer provas que já poderiam ter sido solicitadas na resposta à acusação.",
+                    page: 30,
+                    article: "Art. 402 do CPP",
+                    quote: "Produzidas as provas, ao final da audiência, PODERÃO requerer diligências cuja necessidade se origine de circunstâncias ou fatos APURADOS NA INSTRUÇÃO [...]"
+                },
+                // Q22
+                {
+                    question: "22. A apresentação de memoriais (alegações finais escritas) no procedimento ordinário pode ocorrer em duas situações distintas previstas nos Arts. 403, § 3º, e 404 do CPP. A diferença fundamental entre elas é que:",
+                    options: [
+                        "A) No Art. 403, § 3º, a apresentação é obrigatória, enquanto no Art. 404 é facultativa.",
+                        "B) No Art. 403, § 3º, a apresentação é uma faculdade do juiz (discricionária), enquanto no Art. 404, é uma consequência obrigatória da determinação de diligência imprescindível.",
+                        "C) O prazo para apresentação é de 5 dias no Art. 403, § 3º, e de 10 dias no Art. 404.",
+                        "D) No Art. 403, § 3º, o prazo para sentenciar é de 10 dias, enquanto no Art. 404 o juiz deve sentenciar immediately.",
+                        "E) O Art. 403, § 3º, aplica-se apenas a casos com mais de cinco réus, e o Art. 404, a qualquer caso.",
+                        "F) No Art. 403, § 3º, as partes podem optar pela forma oral, enquanto no Art. 404 a forma escrita é a única admitida."
+                    ],
+                    answer: "B",
+                    justification: "A tabela comparativa na página 31 do material de estudo esclarece essa distinção. A apresentação de memoriais no Art. 403, § 3º, é uma faculdade do juiz ('PODERÁ') em casos complexos. Já no Art. 404, ela é uma consequência obrigatória ('apresentarão') se for ordenada uma diligência considerada imprescindível.",
+                    page: 30,
+                    article: "Arts. 403, § 3º, e 404 do CPP",
+                    quote: "Art. 403, § 3º O juiz PODERÁ [...] conceder às partes o prazo de 5 DIAS [...] para a apresentação de memoriais. [...] Art. 404. Ordenado diligência considerada IMPRESCINDÍVEL [...] as partes apresentarão [...] suas alegações finais, por memorial [...]"
+                },
+                 // Q23
+                {
+                    question: "23. No procedimento do júri, o prazo de 10 dias para o acusado apresentar resposta escrita à acusação, no caso de citação inválida ou por edital, será contado a partir:",
+                    options: [
+                        "A) Da data da publicação do edital.",
+                        "B) Do efetivo cumprimento do mandado ou do comparecimento, em juízo, do acusado ou de defensor constituído.",
+                        "C) Da juntada aos autos do mandado de citação inválido.",
+                        "D) Da nomeação de defensor dativo pelo juiz.",
+                        "E) Do término do prazo de 15 dias do edital de citação.",
+                        "F) Da data em que o juiz declarar a invalidade da citação."
+                    ],
+                    answer: "B",
+                    justification: "O Art. 406, § 1º, estabelece um marco específico para o início do prazo de defesa em situações de citação irregular. Para proteger o réu, o prazo não flui de um ato ficto (publicação), mas de um ato concreto que demonstre sua ciência inequívoca: seu comparecimento em juízo ou o de seu defensor.",
+                    page: 35,
+                    article: "Art. 406, § 1º, do CPP",
+                    quote: "§ 1º O prazo previsto no caput deste artigo será contado a partir do EFETIVO CUMPRIMENTO do mandado ou do comparecimento, em juízo, do acusado ou de defensor constituído, no caso de citação inválida ou por edital."
+                },
+                // Q24
+                {
+                    question: "24. Apresentada a defesa na primeira fase do júri, com arguição de preliminares e juntada de documentos, o juiz ouvirá o Ministério Público ou o querelante no prazo de 5 dias. Após essa manifestação, o juiz, no prazo máximo de 10 dias, deverá:",
+                    options: [
+                        "A) Proferir imediatamente a decisão de pronúncia ou impronúncia.",
+                        "B) Designar a audiência de instrução e julgamento.",
+                        "C) Determinar a inquirição das testemunhas e a realização das diligências requeridas pelas partes.",
+                        "D) Abrir prazo para as alegações finais das partes.",
+                        "E) Absolver sumariamente o acusado, se for o caso.",
+                        "F) Dar nova vista à defesa para se manifestar sobre a fala da acusação."
+                    ],
+                    answer: "C",
+                    justification: "O Art. 410 do CPP estabelece o passo seguinte após a manifestação do MP sobre as preliminares. O juiz não decide o mérito nem designa a audiência imediatamente, mas primeiro determina a produção das provas requeridas pelas partes, para só então marcar a audiência de instrução.",
+                    page: 36,
+                    article: "Art. 410 do CPP",
+                    quote: "Art. 410. O juiz determinará no prazo MÁXIMO de 10 DIAS a: ☑ Inquirição das testemunhas; e ☑ Realização das diligências requeridas pelas partes."
+                },
+                // Q25
+                {
+                    question: "25. Na audiência de instrução da primeira fase do júri, os esclarecimentos dos peritos, conforme o Art. 411, § 1º, do CPP:",
+                    options: [
+                        "A) São obrigatórios sempre que houver laudo pericial nos autos.",
+                        "B) Dependerão de prévio requerimento e de deferimento pelo juiz.",
+                        "C) Podem ser requeridos diretamente pelos jurados, caso já estivessem presentes.",
+                        "D) Ocorrem por escrito, mediante quesitos complementares.",
+                        "E) São o primeiro ato da audiência, antes mesmo da oitiva da vítima.",
+                        "F) São dispensados se o laudo for conclusivo."
+                    ],
+                    answer: "B",
+                    justification: "Assim como no rito ordinário, a oitiva de peritos na audiência de instrução do júri não é automática. O § 1º do Art. 411 condiciona expressamente essa diligência a um requerimento prévio das partes e ao deferimento pelo juiz.",
+                    page: 36,
+                    article: "Art. 411, § 1º, do CPP",
+                    quote: "§ 1º Os esclarecimentos dos peritos DEPENDERÃO de prévio requerimento e de deferimento PELO JUIZ."
+                },
+                // Q26
+                {
+                    question: "26. O Art. 411, § 7º, do CPP, estabelece que 'nenhum ato será adiado, salvo quando imprescindível à prova faltante'. Já o § 8º do mesmo artigo dispõe que 'a testemunha que comparecer será inquirida, independentemente da suspensão da audiência'. A conjugação dessas duas regras significa que:",
+                    options: [
+                        "A) Se uma testemunha de defesa faltar, mas uma de acusação estiver presente, a audiência não poderá ser suspensa, e a testemunha presente será ouvida.",
+                        "B) A audiência só pode ser adiada se todas as testemunhas arroladas faltarem.",
+                        "C) A ausência de uma testemunha, mesmo que sua oitiva seja imprescindível, não autoriza o adiamento da audiência, devendo o juiz julgar com as provas existentes.",
+                        "D) Se uma testemunha-chave faltar, o juiz deve suspender a audiência, mas antes deve ouvir todas as outras testemunhas que estiverem presentes, respeitando a ordem legal.",
+                        "E) A oitiva de testemunhas presentes só ocorrerá se a parte que as arrolou concordar com a continuidade do ato sem a testemunha faltante.",
+                        "F) O adiamento por falta de prova é sempre obrigatório, não cabendo ao juiz decidir sobre a imprescindibilidade."
+                    ],
+                    answer: "D",
+                    justification: "As regras se complementam. A regra geral é não adiar o ato (§ 7º). Se uma testemunha comparece, ela deve ser ouvida para aproveitar sua presença (§ 8º). Contudo, se a testemunha faltante for imprescindível (exceção do § 7º), o juiz pode suspender os trabalhos ou adiar a audiência, mas, antes disso, deve colher o depoimento de quem já está presente, otimizando o andamento processual.",
+                    page: 36,
+                    article: "Art. 411, §§ 7º e 8º, do CPP",
+                    quote: "§ 7° NENHUM ato será adiado, SALVO quando IMPRESCINDÍVEL à PROVA FALTANTE [...]. § 8° A testemunha que comparecer será inquirida, INDEPENDENTEMENTE da suspensão da audiência [...]"
+                },
+                // Q27
+                {
+                    question: "27. Um réu é acusado de homicídio doloso. Sua única tese defensiva, comprovada por laudo pericial, é a de que ele é inimputável por doença mental, nos termos do Art. 26 do Código Penal. Nessa situação, ao final da primeira fase do júri, o juiz deverá:",
+                    options: [
+                        "A) Pronunciar o réu, para que o Conselho de Sentença decida sobre a aplicação de medida de segurança.",
+                        "B) Absolvê-lo desde logo, com fundamento no Art. 415, parágrafo único, do CPP.",
+                        "C) Impronunciar o réu, por ausência de culpabilidade.",
+                        "D) Desclassificar o crime para lesão corporal seguida de morte, por ausência de dolo.",
+                        "E) Suspender o processo até que o réu recupere sua sanidade mental.",
+                        "F) Absolvê-lo desde logo, mas aplicar immediately a medida de segurança de internação."
+                    ],
+                    answer: "B",
+                    justification: "Esta é a exceção da regra. Normalmente, o inimputável não é absolvido sumariamente para que se possa aplicar a medida de segurança. Contudo, se a inimputabilidade for a única tese defensiva, não há outra questão de mérito a ser levada aos jurados. Nesse caso, a lei autoriza a absolvição desde logo pelo juiz togado.",
+                    page: 38,
+                    article: "Art. 415, Parágrafo único, do CPP",
+                    quote: "Parágrafo único. NÃO SE APLICA o disposto no inciso IV do caput deste artigo ao caso de INIMPUTABILIDADE [...] SALVO quando ESTA for a ÚNICA TESE DEFENSIVA."
+                },
+                // Q28
+                {
+                    question: "28. Ao pronunciar o réu por homicídio qualificado, o juiz verifica a existência de indícios de participação de uma outra pessoa que não foi incluída na denúncia. O procedimento correto, segundo o Art. 417 do CPP, é:",
+                    options: [
+                        "A) Aditar a denúncia de ofício para incluir o novo suspeito e submetê-lo ao mesmo processo.",
+                        "B) Determinar o retorno dos autos ao Ministério Público, por 15 dias, para eventual aditamento da denúncia ou nova investigação.",
+                        "C) Ignorar os indícios, pois a pronúncia se limita aos fatos e réus descritos na denúncia.",
+                        "D) Absolver o réu pronunciado, pois a autoria é incerta com a descoberta de novo partícipe.",
+                        "E) Extrair cópias e determinar a instauração de novo inquérito policial, sem devolver os autos ao MP.",
+                        "F) Pronunciar o réu e, na mesma decisão, decretar a prisão preventiva do novo suspeito."
+                    ],
+                    answer: "B",
+                    justification: "O juiz não pode aditar a denúncia nem incluir de ofício um novo réu. Se surgirem indícios contra outra pessoa, ele deve cumprir sua função de fiscal do processo, determinando o retorno dos autos ao titular da ação penal (Ministério Público) para que este tome as providências cabíveis, no prazo de 15 dias.",
+                    page: 39,
+                    article: "Art. 417 do CPP",
+                    quote: "Art. 417. Se houver indícios de autoria ou de participação de outras pessoas NÃO INCLUÍDAS na acusação, o juiz, ao pronunciar ou impronunciar o acusado, determinará o retorno dos autos ao Ministério Público, por 15 DIAS [...]"
+                },
+                // Q29
+                {
+                    question: "29. Após a preclusão da decisão de pronúncia, mas antes do julgamento em plenário, surge uma circunstância superveniente que altera a classificação do crime (por exemplo, a vítima, que se acreditava ter morrido, é encontrada viva). De acordo com o Art. 421, § 1º, do CPP, o juiz presidente do Tribunal do Júri deverá:",
+                    options: [
+                        "A) Anular a pronúncia e reiniciar o processo.",
+                        "B) Levar o caso a julgamento, para que os jurados decidam sobre a nova classificação.",
+                        "C) Ordenar a remessa dos autos ao Ministério Público para se manifestar.",
+                        "D) Absolver sumariamente o réu, pela inexistência do crime de homicídio.",
+                        "E) Desclassificar o crime de ofício e proferir nova sentença.",
+                        "F) Arquivar o processo, pois a pronúncia já está preclusa."
+                    ],
+                    answer: "C",
+                    justification: "A preclusão da pronúncia não é absoluta. Se surgir uma circunstância superveniente que altere a classificação do crime (especialmente uma que retire a competência do júri), o juiz deve reabrir a oportunidade para o titular da ação penal se manifestar, ordenando a remessa dos autos ao Ministério Público.",
+                    page: 40,
+                    article: "Art. 421, § 1º, do CPP",
+                    quote: "§ 1º AINDA QUE preclusa a decisão de PRONÚNCIA, havendo circunstância superveniente que altere a classificação do crime, o juiz ordenará a remessa dos autos ao Ministério Público."
+                },
+                 // Q30
+                {
+                    question: "30. A lista geral de jurados, publicada até 10 de outubro, pode ser alterada. Conforme o Art. 426, § 1º, do CPP, essa alteração pode ocorrer:",
+                    options: [
+                        "A) Apenas mediante reclamação do Ministério Público.",
+                        "B) De ofício pelo juiz ou mediante reclamação de qualquer do povo, até o dia 10 de novembro.",
+                        "C) Apenas por requerimento da OAB ou da Defensoria Pública.",
+                        "D) A qualquer tempo, até a data do sorteio para a reunião periódica.",
+                        "E) Apenas se for comprovado erro material na inclusão ou exclusão de nomes.",
+                        "F) De ofício pelo juiz, a qualquer momento, mas a reclamação popular só é admitida até 10 de outubro."
+                    ],
+                    answer: "B",
+                    justification: "A lei prevê um período para impugnação da lista provisória de jurados. Essa alteração pode ser feita tanto de ofício pelo juiz quanto por reclamação de qualquer cidadão ('qualquer do povo'), e o prazo final para essa modificação é a data da publicação definitiva da lista, que ocorre até 10 de novembro.",
+                    page: 47,
+                    article: "Art. 426, § 1º, do CPP",
+                    quote: "§ 1º A lista PODERÁ ser alterada, de ofício ou mediante reclamação de qualquer do povo ao juiz presidente ATÉ o dia 10 de NOVEMBRO, data de sua publicação DEFINITIVA."
+                },
+                 // Q31
+                {
+                    question: "31. O pedido de desaforamento do julgamento não será admitido em determinadas situações. Assinale a alternativa que descreve corretamente uma dessas vedações, conforme o Art. 427, § 4º, do CPP.",
+                    options: [
+                        "A) Quando o réu estiver preso preventivamente.",
+                        "B) Se o pedido for formulado apenas pela defesa.",
+                        "C) Na pendência de recurso contra a decisão de pronúncia.",
+                        "D) Se o crime tiver ocorrido há mais de dois anos.",
+                        "E) Quando houver apenas um réu no processo.",
+                        "F) Se o pedido for baseado exclusivamente em excesso de serviço."
+                    ],
+                    answer: "C",
+                    justification: "O Art. 427, § 4º, estabelece marcos preclusivos para o pedido de desaforamento. Um deles é a pendência de recurso contra a decisão de pronúncia. Enquanto o tribunal não decidir se a pronúncia é válida, não se pode discutir a mudança do local do julgamento.",
+                    page: 48,
+                    article: "Art. 427, § 4º, do CPP",
+                    quote: "§ 4º Na PENDÊNCIA de recurso contra a decisão de PRONÚNCIA [...] NÃO se admitirá o pedido de desaforamento [...]"
+                },
+                // Q32
+                {
+                    question: "32. O assistente de acusação que desejar atuar na sessão de julgamento em plenário do júri deverá requerer sua habilitação em um prazo específico, sob pena de não ser admitido. De acordo com o Art. 430 do CPP, esse prazo é de:",
+                    options: [
+                        "A) Até 10 dias antes da data da sessão.",
+                        "B) A qualquer momento antes do início dos debates.",
+                        "C) No mesmo prazo de 5 dias para o arrolamento de testemunhas.",
+                        "D) Até 5 dias antes da data da sessão na qual pretenda atuar.",
+                        "E) Até 48 horas antes do início da sessão de julgamento.",
+                        "F) No prazo de 24 horas após a publicação da pauta de julgamentos."
+                    ],
+                    answer: "D",
+                    justification: "A habilitação do assistente de acusação para atuar em plenário não pode ocorrer a qualquer momento. O Art. 430 fixa um prazo limite de 5 dias antes da data da sessão para que o requerimento seja feito.",
+                    page: 50,
+                    article: "Art. 430 do CPP",
+                    quote: "Art. 430. O assistente somente será admitido se tiver requerido sua habilitação ATÉ 5 DIAS antes da data da sessão na qual pretenda atuar."
+                },
+                 // Q33
+                {
+                    question: "33. O sorteio dos 25 jurados que atuarão na reunião periódica deve ser realizado em um intervalo de tempo específico antes da instalação da reunião. Conforme o Art. 433, § 1º, do CPP, esse sorteio será realizado:",
+                    options: [
+                        "A) Exatamente 15 dias úteis antes da instalação da reunião.",
+                        "B) Entre o 15º e o 10º dia útil antecedente à instalação da reunião.",
+                        "C) Na semana imediatamente anterior à instalação da reunião.",
+                        "D) No primeiro dia útil do mês da reunião periódica.",
+                        "E) Com antecedência mínima de 5 dias corridos da instalação da reunião.",
+                        "F) A critério do juiz presidente, desde que haja tempo hábil para a convocação."
+                    ],
+                    answer: "B",
+                    justification: "O CPP estabelece um intervalo de tempo preciso para a realização do sorteio dos 25 jurados, garantindo previsibilidade e tempo hábil para a convocação. Esse intervalo é entre o 15º e o 10º dia útil antes da data marcada para o início da reunião.",
+                    page: 50,
+                    article: "Art. 433, § 1º, do CPP",
+                    quote: "§ 1º O sorteio será realizado entre o 15º e o 10º dia ÚTIL antecedente à instalação da reunião."
+                },
+                // Q34
+                {
+                    question: "34. A audiência de sorteio dos jurados não será adiada pelo não comparecimento das partes. Além disso, o Art. 433, § 3º, do CPP estabelece uma regra sobre o jurado que não foi sorteado para compor o grupo dos 25. Qual é essa regra?",
+                    options: [
+                        "A) Fica automaticamente excluído das próximas reuniões daquele ano.",
+                        "B) Poderá ter o seu nome novamente incluído para as reuniões futuras.",
+                        "C) Será convocado como suplente para a reunião em curso.",
+                        "D) Deverá justificar sua ausência para poder participar de sorteios futuros.",
+                        "E) Fica impedido de servir como jurado pelo prazo de 12 meses.",
+                        "F) Terá seu nome incluído preferencialmente no próximo sorteio."
+                    ],
+                    answer: "B",
+                    justification: "O fato de um jurado da lista geral não ser sorteado para compor o grupo dos 25 de uma determinada reunião não o exclui do corpo de jurados. Seu nome pode ser incluído novamente nos sorteios para as reuniões futuras daquele ano.",
+                    page: 50,
+                    article: "Art. 433, § 3º, do CPP",
+                    quote: "§ 3º O jurado não sorteado PODERÁ ter o seu nome novamente incluído para as reuniões futuras."
+                },
+                // Q35
+                {
+                    question: "35. O Art. 437 do CPP lista os isentos do serviço do júri. Assinale a alternativa que contém apenas pessoas que, em razão de suas funções, estão isentas.",
+                    options: [
+                        "A) Médicos, professores e advogados.",
+                        "B) O Presidente da República, os Governadores e os Prefeitos Municipais.",
+                        "C) Vereadores, Deputados Estaduais e Senadores, mas não Deputados Federais.",
+                        "D) Servidores do Poder Executivo, Legislativo e Judiciário em geral.",
+                        "E) Militares da reserva, policiais aposentados e bombeiros voluntários.",
+                        "F) Cidadãos maiores de 60 anos e pessoas com notório saber jurídico."
+                    ],
+                    answer: "B",
+                    justification: "O Art. 437 elenca um rol de autoridades que, em razão da relevância e da natureza de suas funções, estão isentas do serviço do júri. A alternativa B é a única que contém apenas cargos de chefia do Poder Executivo listados expressamente nos incisos I, II e IV do referido artigo.",
+                    page: 51,
+                    article: "Art. 437 do CPP",
+                    quote: "Art. 437. Estão ISENTOS do serviço do júri: I - O Presidente da República e os Ministros de Estado; II - Os Governadores e seus respectivos Secretários; [...] IV - Os Prefeitos Municipais;"
+                },
+                // Q36
+                {
+                    question: "36. O exercício efetivo da função de jurado constitui direito a preferência, em igualdade de condições, em determinadas situações. De acordo com o Art. 440 do CPP, essa preferência se aplica em:",
+                    options: [
+                        "A) Processos seletivos de empresas privadas conveniadas com o Poder Judiciário.",
+                        "B) Licitações públicas e provimento, mediante concurso, de cargo ou função pública.",
+                        "C) Matrícula em instituições de ensino superior públicas.",
+                        "D) Obtenção de financiamentos em bancos públicos.",
+                        "E) Distribuição de programas habitacionais do governo.",
+                        "F) Redução de alíquotas de impostos federais."
+                    ],
+                    answer: "B",
+                    justification: "O Art. 440 prevê benefícios concretos para quem exerce a função de jurado, estabelecendo um direito de preferência, em igualdade de condições, em licitações públicas e em concursos para provimento de cargo ou função pública, além de promoção funcional ou remoção voluntária.",
+                    page: 53,
+                    article: "Art. 440 do CPP",
+                    quote: "Art. 440. Constitui também direito do jurado [...] PREFERÊNCIA, em igualdade de condições: ☑ Nas licitações públicas; ☑ No provimento, mediante concurso, de cargo ou função pública. Bem como nos casos de: Promoção funcional; ou Remoção voluntária."
+                },
+                // Q37
+                {
+                    question: "37. A escusa de servir no júri, fundada em motivo relevante, deve ser apresentada em um momento específico. Conforme o Art. 443 do CPP, esse momento é:",
+                    options: [
+                        "A) No prazo de 5 dias após a convocação.",
+                        "B) Até 48 horas antes da sessão de julgamento.",
+                        "C) Até o momento da chamada dos jurados, ressalvadas as hipóteses de força maior.",
+                        "D) A qualquer momento, desde que devidamente comprovada.",
+                        "E) Apenas no ato do alistamento anual.",
+                        "F) Durante o sorteio para a formação do Conselho de Sentença."
+                    ],
+                    answer: "C",
+                    justification: "A lei estabelece um momento processual preclusivo para a apresentação de escusa (justificativa para não servir). O jurado deve apresentá-la, devidamente comprovada, até o momento da chamada que antecede a formação do conselho, salvo em situações de força maior, que podem ser comprovadas posteriormente.",
+                    page: 53,
+                    article: "Art. 443 do CPP",
+                    quote: "Art. 443. Somente será aceita escusa fundada em motivo relevante devidamente comprovado e apresentada, RESSALVADAS as hipóteses de FORÇA MAIOR, até o momento da chamada dos jurados."
+                },
+                // Q38
+                {
+                    question: "38. O jurado, no exercício da função ou a pretexto de exercê-la, será responsável criminalmente nos mesmos termos em que o são:",
+                    options: [
+                        "A) Os membros do Ministério Público.",
+                        "B) Os defensores públicos.",
+                        "C) As testemunhas do processo.",
+                        "D) Os juízes togados.",
+                        "E) Os funcionários públicos em geral.",
+                        "F) Os auxiliares da justiça, como peritos e intérpretes."
+                    ],
+                    answer: "D",
+                    justification: "O Art. 445 equipara a responsabilidade criminal do jurado, no exercício da função, à dos juízes togados. Isso significa que eles podem responder por crimes como prevaricação ou corrupção passiva, por exemplo.",
+                    page: 53,
+                    article: "Art. 445 do CPP",
+                    quote: "Art. 445. O jurado, no exercício da função ou a pretexto de exercê-la, será responsável criminalmente nos mesmos termos em que o são os juízes togados."
+                },
+                // Q39
+                {
+                    question: "39. Durante a formação do Conselho de Sentença, o juiz verifica que dois jurados sorteados são irmãos. Ambos são os primeiros a serem sorteados. Outro jurado sorteado, o quinto, manifestou prévia disposição para condenar o réu. A distinção correta entre as situações, conforme os Arts. 448 e 449 do CPP, é que a relação de parentesco entre os irmãos gera ____________, enquanto a prévia disposição do outro jurado gera ____________.",
+                    options: [
+                        "A) suspeição; incompatibilidade.",
+                        "B) incompatibilidade; impedimento.",
+                        "C) impedimento; incompatibilidade.",
+                        "D) suspeição; impedimento.",
+                        "E) impedimento; suspeição.",
+                        "F) incompatibilidade; suspeição."
+                    ],
+                    answer: "C",
+                    justification: "O material de estudo diferencia claramente os institutos. O parentesco (relação objetiva) entre jurados é causa de impedimento (Art. 448). A manifestação de prévia disposição para condenar ou absolver (fator subjetivo que afeta a imparcialidade) é causa de incompatibilidade (Art. 449).",
+                    page: 54,
+                    article: "Arts. 448 e 449 do CPP",
+                    quote: "Art. 448. SÃO IMPEDIDOS DE SERVIR NO MESMO CONSELHO: [...] IV - Irmãos [...]. Art. 449. NÃO PODERÁ SERVIR O JURADO QUE: [...] III - Tiver manifestado prévia disposição para condenar ou absolver o acusado."
+                },
+                 // Q40
+                {
+                    question: "40. Se, em razão das recusas, dispensas, impedimentos e suspeições, não houver número mínimo de 7 jurados para a formação do Conselho de Sentença, o julgamento será adiado. O que acontece com os jurados que foram excluídos por impedimento ou suspeição para fins de verificação do número legal para a realização da sessão?",
+                    options: [
+                        "A) São desconsiderados, e o número legal deve ser atingido apenas com os jurados aptos.",
+                        "B) São computados para a constituição do número legal exigível para a realização da sessão.",
+                        "C) São multados e excluídos da lista geral de jurados.",
+                        "D) São convocados para a próxima sessão como suplentes obrigatórios.",
+                        "E) O juiz deve sortear suplentes immediately para substituí-los na mesma sessão.",
+                        "F) A sessão é anulada, e um novo sorteio geral de 25 jurados deve ser realizado."
+                    ],
+                    answer: "B",
+                    justification: "O Art. 451 estabelece que, para fins de verificação do número mínimo de 15 jurados para instalar a sessão (conforme Art. 463), os jurados que foram excluídos por impedimento ou suspeição são contados. Isso evita que a sessão seja adiada desnecessariamente.",
+                    page: 55,
+                    article: "Art. 451 do CPP",
+                    quote: "Art. 451. Os jurados excluídos por impedimento, suspeição ou incompatibilidade SERÃO CONSIDERADOS para a constituição do número legal exigível para a realização da sessão."
+                },
+                 // Q41
+                {
+                    question: "41. O mesmo Conselho de Sentença poderá conhecer de mais de um processo no mesmo dia, desde que as partes o aceitem. Nesse caso, o Art. 452 do CPP estabelece uma condição para a validade do segundo julgamento, que é:",
+                    options: [
+                        "A) A dispensa de novo interrogatório do acusado.",
+                        "B) A leitura resumida das peças processuais.",
+                        "C) Que seus integrantes deverão prestar novo compromisso.",
+                        "D) A concordância expressa do juiz presidente.",
+                        "E) Que os crimes sejam da mesma natureza.",
+                        "F) A ausência de testemunhas a serem ouvidas."
+                    ],
+                    answer: "C",
+                    justification: "A possibilidade de o mesmo Conselho de Sentença julgar mais de um caso no mesmo dia é uma medida de economia processual, mas a lei impõe uma condição para preservar a solenidade e a legalidade do ato: os jurados devem prestar um novo compromisso para cada processo que irão julgar.",
+                    page: 55,
+                    article: "Art. 452 do CPP",
+                    quote: "Art. 452. O mesmo Conselho de Sentença PODERÁ conhecer de mais de um processo, no mesmo dia, SE as partes o aceitarem, hipótese em que seus integrantes deverão prestar NOVO COMPROMISSO."
+                },
+                 // Q42
+                {
+                    question: "42. Se o Ministério Público, devidamente intimado, não comparecer à sessão de julgamento do Tribunal do Júri, o juiz presidente deverá, conforme o Art. 455 do CPP:",
+                    options: [
+                        "A) Nomear um promotor ad hoc para atuar na sessão e prosseguir com o julgamento.",
+                        "B) Adiar o julgamento para o primeiro dia desimpedido da mesma reunião, cientificando as partes.",
+                        "C) Dissolver o Conselho de Sentença e redesignar o julgamento para a próxima reunião periódica.",
+                        "D) Julgar o processo extinto por abandono da acusação.",
+                        "E) Determinar o prosseguimento do julgamento, cabendo ao assistente de acusação, se houver, sustentar a denúncia.",
+                        "F) Suspender a sessão e comunicar immediately o Procurador-Geral de Justiça para que designe um substituto."
+                    ],
+                    answer: "B",
+                    justification: "O Art. 455 do CPP estabelece o procedimento a ser seguido na ausência do promotor. O julgamento é adiado para o primeiro dia desimpedido da mesma reunião, e as partes são notificadas, assim como o Procurador-Geral de Justiça.",
+                    page: "Não consta no extrato, mas é o Art. 455",
+                    article: "Art. 455 do CPP",
+                    quote: "Art. 455. Se o Ministério Público não comparecer, o juiz presidente adiará o julgamento para o primeiro dia desimpedido da mesma reunião, cientificadas as partes e o Procurador-Geral de Justiça."
+                },
+                // Q43
+                {
+                    question: "43. Se a falta, sem escusa legítima, for do advogado do acusado, e outro não for por este constituído, o julgamento será adiado somente uma vez. Na nova data designada, caso o advogado falte novamente, o Art. 456, § 2º, do CPP determina que:",
+                    options: [
+                        "A) O julgamento será realizado à revelia, sem defensor.",
+                        "B) O juiz nomeará um defensor ad hoc apenas para o ato e realizará o julgamento no mesmo dia.",
+                        "C) O processo será suspenso até que o réu constitua novo advogado.",
+                        "D) O juiz intimará a Defensoria Pública para o novo julgamento, que será adiado para o primeiro dia desimpedido, observado o prazo mínimo de 10 dias.",
+                        "E) O juiz comunicará novamente a OAB e adiará o julgamento por tempo indeterminado.",
+                        "F) O réu será considerado indefeso e o processo anulado desde a pronúncia."
+                    ],
+                    answer: "D",
+                    justification: "A lei busca garantir a defesa técnica. Após uma primeira falta, se o advogado constituído faltar novamente, o juiz não realizará o julgamento com um defensor nomeado às pressas. Ele nomeará a Defensoria Pública (ou um dativo) e adiará o julgamento, garantindo um prazo mínimo de 10 dias para que o novo defensor estude o caso.",
+                    page: "Não consta no extrato, mas é o Art. 456",
+                    article: "Art. 456, § 2º, do CPP",
+                    quote: "§ 2º Na data e hora designadas para o novo julgamento, se o advogado intimado não comparecer, o juiz intimará a Defensoria Pública para o novo julgamento, que será adiado para o primeiro dia desimpedido, observado o prazo mínimo de 10 (dez) dias."
+                },
+                 // Q44
+                {
+                    question: "44. O acusado preso não foi conduzido para a sessão de julgamento em plenário. A regra é o adiamento do julgamento. Contudo, o Art. 457, § 2º, do CPP, prevê uma exceção em que o julgamento ocorrerá mesmo sem a presença do réu preso. Qual é essa exceção?",
+                    options: [
+                        "A) Se o crime for afiançável.",
+                        "B) Se houver pedido de dispensa de comparecimento subscrito por ele e seu defensor.",
+                        "C) Se as testemunhas de acusação já tiverem sido ouvidas em juízo.",
+                        "D) Se o réu estiver cumprindo pena em regime semiaberto.",
+                        "E) Se a ausência for para garantir a segurança das testemunhas.",
+                        "F) Se o defensor concordar expressamente com a realização do julgamento sem o réu."
+                    ],
+                    answer: "B",
+                    justification: "O direito de presença do réu é renunciável. Se tanto o acusado preso quanto seu defensor, de comum acordo, solicitarem a dispensa do comparecimento, o julgamento poderá ocorrer sem a sua presença, pois entende-se que é uma estratégia da defesa.",
+                    page: "Não consta no extrato, mas é o Art. 457",
+                    article: "Art. 457, § 2º, do CPP",
+                    quote: "§ 2º Se o acusado preso não for conduzido, o julgamento será adiado para o primeiro dia desimpedido da mesma reunião, salvo se houver pedido de dispensa de comparecimento subscrito por ele e seu defensor."
+                },
+                // Q45
+                {
+                    question: "45. Uma testemunha, devidamente intimada por mandado a requerimento da parte, que declarou não prescindir de seu depoimento, não comparece à sessão de julgamento. O juiz presidente, conforme o Art. 461, § 1º, do CPP, poderá adotar uma das seguintes condutas:",
+                    options: [
+                        "A) Dispensar a oitiva da testemunha e prosseguir com o julgamento.",
+                        "B) Multar a testemunha e determinar que seu depoimento seja substituído pela leitura de suas declarações no inquérito.",
+                        "C) Suspender os trabalhos e mandar conduzir a testemunha coercitivamente, ou adiar o julgamento para o primeiro dia desimpedido, ordenando sua condução.",
+                        "D) Decretar a prisão da testemunha por crime de desobediência e prosseguir com os debates.",
+                        "E) Permitir que a parte substitua a testemunha ausente por outra, que será ouvida immediately.",
+                        "F) Anular a sessão de julgamento, por cerceamento de defesa ou de acusação."
+                    ],
+                    answer: "C",
+                    justification: "Quando a parte insiste na oitiva de uma testemunha faltante (cláusula de imprescindibilidade), o juiz tem duas opções para garantir a produção da prova: ou suspende a sessão para conduzir a testemunha à força no mesmo dia, ou adia o julgamento e já determina a condução para a nova data.",
+                    page: "Não consta no extrato, mas é o Art. 461",
+                    article: "Art. 461, § 1º, do CPP",
+                    quote: "§ 1º Se a testemunha não comparecer, o juiz presidente suspenderá os trabalhos e mandará conduzi-la ou adiará o julgamento para o primeiro dia desimpedido, ordenando a sua condução."
+                },
+                // Q46
+                {
+                    question: "46. Para a instalação dos trabalhos da sessão de julgamento do Tribunal do Júri, o Art. 463 do CPP exige o comparecimento de um número mínimo de jurados. Qual é esse número?",
+                    options: [
+                        "A) 25 jurados.",
+                        "B) 21 jurados.",
+                        "C) 18 jurados.",
+                        "D) 15 jurados.",
+                        "E) 10 jurados.",
+                        "F) 7 jurados."
+                    ],
+                    answer: "D",
+                    justification: "A lei estabelece um quórum mínimo para a instalação da sessão de julgamento. Dos 25 jurados sorteados para a reunião, é necessário que pelo menos 15 compareçam para que os trabalhos possam ser iniciados.",
+                    page: "Não consta no extrato, mas é o Art. 463",
+                    article: "Art. 463 do CPP",
+                    quote: "Art. 463. Comparecendo, pelo menos, 15 (quinze) jurados, o juiz presidente declarará instalados os trabalhos [...]"
+                },
+                // Q47
+                {
+                    question: "47. Antes do sorteio dos membros do Conselho de Sentença, o juiz presidente fará uma advertência aos jurados, conforme o Art. 466, § 1º, do CPP. A violação dessa advertência, que consiste em comunicar-se com outrem ou manifestar opinião sobre o processo, sujeita o jurado a:",
+                    options: [
+                        "A) Apenas exclusão do Conselho de Sentença.",
+                        "B) Apenas multa, no valor de 1 a 10 salários mínimos.",
+                        "C) Exclusão do Conselho e multa, na forma do § 2º do art. 436 deste Código.",
+                        "D) Processo por crime de desobediência e exclusão do Conselho.",
+                        "E) Prisão administrativa de até 24 horas, determinada pelo juiz presidente.",
+                        "F) Apenas uma advertência verbal, a ser consignada em ata."
+                    ],
+                    answer: "C",
+                    justification: "A incomunicabilidade é um pilar do julgamento pelo júri. A sua quebra acarreta uma dupla sanção: a exclusão do jurado do Conselho de Sentença daquele julgamento e a aplicação de uma multa, conforme remissão expressa ao artigo que trata das sanções gerais ao serviço do júri.",
+                    page: "Não consta no extrato, mas é o Art. 466",
+                    article: "Art. 466, § 1º, do CPP",
+                    quote: "§ 1º O juiz presidente também advertirá os jurados de que, uma vez sorteados, não poderão comunicar-se entre si e com outrem, nem manifestar sua opinião sobre o processo, sob pena de exclusão do Conselho e multa, na forma do § 2º do art. 436 deste Código."
+                },
+                // Q48
+                {
+                    question: "48. Durante a formação do Conselho de Sentença, a defesa e, depois dela, o Ministério Público, poderão recusar jurados sorteados, sem motivar a recusa (recusa peremptória). De acordo com o Art. 468 do CPP, qual o número máximo de recusas para cada parte?",
+                    options: [
+                        "A) 1 recusa para cada parte.",
+                        "B) 2 recusas para cada parte.",
+                        "C) 3 recusas para cada parte.",
+                        "D) 5 recusas para cada parte.",
+                        "E) 7 recusas para cada parte.",
+                        "F) Nenhuma, todas as recusas devem ser motivadas."
+                    ],
+                    answer: "C",
+                    justification: "A recusa peremptória ou imotivada é uma ferramenta estratégica das partes para compor o conselho. A lei garante a cada parte (defesa e acusação) o direito de recusar até 3 jurados sem necessidade de apresentar qualquer justificativa.",
+                    page: "Não consta no extrato, mas é o Art. 468",
+                    article: "Art. 468 do CPP",
+                    quote: "Art. 468. À medida que as cédulas forem sendo retiradas da urna, o juiz presidente as lerá, e a defesa e, depois dela, o Ministério Público poderão recusar os jurados sorteados, até 3 (três) cada parte, sem motivar a recusa."
+                },
+                // Q49
+                {
+                    question: "49. Em um processo com dois acusados, a defesa de cada um recusa 3 jurados, totalizando 6 recusas. Devido a outras dispensas, não se obtém o número mínimo de 7 jurados para compor o Conselho. Nesse caso, o Art. 469, § 1º, do CPP, determina que:",
+                    options: [
+                        "A) O julgamento será adiado para que suplentes sejam convocados.",
+                        "B) Ocorrerá a separação dos julgamentos.",
+                        "C) O número de recusas será reduzido para 2 para cada defesa.",
+                        "D) O juiz escolherá os jurados faltantes dentre os presentes.",
+                        "E) O julgamento será desaforado para outra comarca.",
+                        "F) Os jurados recusados serão reconvocados para compor o Conselho."
+                    ],
+                    answer: "B",
+                    justification: "Se, por conta do exercício do direito de recusa em um concurso de agentes, não for possível formar o Conselho de Sentença, a solução legal é a separação dos julgamentos. Isso garante que cada acusado seja julgado por um conselho distinto, preservando o direito de recusa de cada defesa.",
+                    page: "Não consta no extrato, mas é o Art. 469",
+                    article: "Art. 469, § 1º, do CPP",
+                    quote: "§ 1º Se, em consequência das recusas, não for obtido o número mínimo de 7 (sete) jurados para compor o Conselho de Sentença, deverá ser procedida à separação dos julgamentos [...]"
+                },
+                // Q50
+                {
+                    question: "50. Formado o Conselho de Sentença, os jurados prestam o compromisso legal. Em seguida, conforme o parágrafo único do Art. 472 do CPP, o jurado receberá cópias:",
+                    options: [
+                        "A) Da denúncia, da defesa prévia e do laudo pericial.",
+                        "B) Da pronúncia ou, se for o caso, das decisões posteriores que julgaram admissível a acusação e do relatório do processo.",
+                        "C) De todo o processo, em meio digital, para análise.",
+                        "D) Apenas do relatório do processo, elaborado pelo juiz presidente.",
+                        "E) Das alegações finais da acusação e da defesa na primeira fase.",
+                        "F) Do interrogatório do réu e dos depoimentos das principais testemunhas."
+                    ],
+                    answer: "B",
+                    justification: "Após o compromisso, para que os jurados possam se situar sobre o caso que irão julgar, a lei determina a entrega de cópias das peças que delimitam a acusação (a decisão de pronúncia ou as que a sucederam) e de um resumo dos principais atos do processo (o relatório).",
+                    page: "Não consta no extrato, mas é o Art. 472",
+                    article: "Art. 472, Parágrafo único, do CPP",
+                    quote: "Parágrafo único. O jurado, em seguida, receberá cópias da pronúncia ou, se for o caso, das decisões posteriores que julgaram admissível a acusação e do relatório do processo."
+                }
+            ];
+
+            const container = document.getElementById('remaining-questions');
+            questions.forEach((q, index) => {
+                const questionIndex = index + 11;
+                const optionsHTML = q.options.map((opt, i) => {
+                    const optionId = `q${questionIndex}${String.fromCharCode(97 + i)}`;
+                    return `<div><input type="radio" name="q${questionIndex}" id="${optionId}" class="alternativa-input"><label for="${optionId}" class="alternativa-label">${opt}</label></div>`;
+                }).join('');
+
+                const questionHTML = `
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <p class="font-semibold text-lg mb-4">${q.question}</p>
+                        <div class="space-y-2">${optionsHTML}</div>
+                        <button class="toggle-justificativa mt-4 bg-sky-600 text-white py-2 px-4 rounded-md hover:bg-sky-700 transition">Ver Justificativa</button>
+                        <div class="justificativa">
+                            <p class="font-bold">Alternativa Correta: ${q.answer}</p>
+                            <p class="mt-2"><strong>Justificativa:</strong> ${q.justification}</p>
+                            <p class="mt-2 text-sm text-gray-600"><strong>Página do Arquivo:</strong> ${q.page}</p>
+                            <p class="mt-2 text-sm text-gray-600"><strong>Artigo:</strong> ${q.article}</p>
+                            <blockquote class="mt-2 p-2 bg-gray-100 border-l-4 border-gray-300 text-sm">"${q.quote}"</blockquote>
+                        </div>
+                    </div>
+                `;
+                container.innerHTML += questionHTML;
+            });
+
+            // Event Listeners for all buttons
+            const buttons = document.querySelectorAll('.toggle-justificativa');
+            buttons.forEach(button => {
+                button.addEventListener('click', function () {
+                    const justificativaDiv = this.nextElementSibling;
+                    justificativaDiv.classList.toggle('visible');
+                    if (justificativaDiv.classList.contains('visible')) {
+                        this.textContent = 'Ocultar Justificativa';
+                    } else {
+                        this.textContent = 'Ver Justificativa';
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
